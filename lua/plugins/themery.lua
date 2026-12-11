@@ -1,56 +1,23 @@
-require("themery").setup({
-	themes = {
-		"blue",
-    {
-      name = "cyberdream",
-      colorscheme = "cyberdream",
-      before = [[
-        vim.opt.background = "dark"
-      ]],
-    },
-    {
-      name = "cyberdream-light",
-      colorscheme = "cyberdream-light",
-      before = [[
-        vim.opt.background = "light"
-      ]],
-    },
-		"darkblue",
-		"default",
-		"delek",
-		"desert",
-		"elflord",
-		"evening",
-		"habamax",
-		"industry",
-		"kanagawa",
-		"kanagawa-dragon",
-		"kanagawa-lotus",
-		"kanagawa-wave",
-		"koehler",
-		"lunaperche",
-		"morning",
-		"murphy",
-		"pablo",
-		"peachpuff",
-		"quiet",
-		"retrobox",
-		"ron",
-		"shine",
-		"slate",
-		"sorbet",
-		"tokyonight",
-		"tokyonight-day",
-		"tokyonight-moon",
-		"tokyonight-night",
-		"tokyonight-storm",
-		"torte",
-		"unokai",
-		"vague",
-		"vim",
-		"wildcharm",
-		"zaibatsu",
-		"zellner",
-	},
-	livePreview = true,
+vim.pack.add({
+	{ src = 'https://github.com/rebelot/kanagawa.nvim' },
+	{ src = 'https://github.com/folke/tokyonight.nvim' },
+	{ src = 'https://github.com/scottmckendry/cyberdream.nvim' },
+	{ src = 'https://github.com/vague-theme/vague.nvim' },
+	{ src = 'https://github.com/zaldih/themery.nvim' },
 })
+
+require("themery").setup({
+  themes = {
+    "kanagawa",
+    "kanagawa-dragon",
+    "kanagawa-wave",
+    "kanagawa-lotus",
+    "vague",
+    "cyberdream",
+    "tokyonight",
+    "tokyonight-moon",
+    "tokyonight-storm",
+  }, -- Your list of installed colorschemes.
+  livePreview = true, -- Apply theme while picking. Default to true.
+})
+
