@@ -1,3 +1,8 @@
+--- Outputs all keymaps set
+--- :redir @a | silent map | redir END | new | put a
+---
+---
+
 local function map(mode, key, value, opts)
 	opts = opts or { noremap = true, silent = true }
 	vim.keymap.set(mode, key, value, opts)
