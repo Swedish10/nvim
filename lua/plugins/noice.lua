@@ -1,8 +1,3 @@
-vim.pack.add({
-  { src = 'https://github.com/folke/noice.nvim'},
-	{ src = 'https://github.com/rcarriga/nvim-notify'},
-})
-
 require("noice").setup({
   lsp = {
     -- override markdown rendering so that **cmp** and other plugins use **Treesitter**
