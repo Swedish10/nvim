@@ -66,6 +66,8 @@ let
     nixd
     nixfmt
     ripgrep
+    zip
+    unzip
   ];
 
   defaultRuntime = with pkgs; [
