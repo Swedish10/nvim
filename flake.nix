@@ -1,5 +1,5 @@
 {
-  description = "Flake exporting a configured neovim package";
+  description = "Flake exporting Swedish10's configured neovim package";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
   inputs.wrappers.url = "github:nix-community/nix-wrapper-modules";
   inputs.wrappers.inputs.nixpkgs.follows = "nixpkgs";
