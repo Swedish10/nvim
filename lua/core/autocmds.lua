@@ -141,6 +141,11 @@ vim.api.nvim_create_user_command("PackCheck", function()
   end
 end, { desc = "List non active plugins and select to delete" })
 
+
+vim.api.nvim_create_user_command("Format", function()
+  vim.lsp.buf.format()
+end, {})
+
 --- Checks whether or not the plugin is installed
 ---  before it loads for nix minimal config
 ---@param modname string
