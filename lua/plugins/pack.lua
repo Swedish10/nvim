@@ -23,4 +23,6 @@ vim.pack.add({
   { src = 'https://github.com/ibhagwan/fzf-lua' },
   { src = 'https://github.com/windwp/nvim-autopairs' },
   { src = 'https://github.com/alibi85/blade-runner.nvim' },
+  { src = 'https://github.com/kdheepak/lazygit.nvim' },
+  { src = 'https://github.com/nvim-lua/plenary.nvim' },
 })
