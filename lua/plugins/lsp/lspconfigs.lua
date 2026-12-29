@@ -123,8 +123,8 @@ vim.lsp.enable({
 local isNix = vim.g.nix_info_plugin_name ~= nil
 if isNix then
   vim.lsp.enable({
-    "nixd"
-    "html"
-    "cssls"
+    "nixd",
+    "html",
+    "cssls",
   })
 end
