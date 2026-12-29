@@ -84,6 +84,7 @@ let
     marksman
     bash-language-server
     superhtml
+    vscode-langservers-extracted
   ];
 
   customPlugins = minimalPlugins ++ (if minimal then [ ] else defaultPlugins);

@@ -125,6 +125,6 @@ if isNix then
   vim.lsp.enable({
     "nixd"
     "html"
-    "css"
+    "cssls"
   })
 end
