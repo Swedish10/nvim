@@ -28,6 +28,8 @@ let
     blink-lib
     conform-nvim
     lazygit-nvim
+    nvim-ts-autotag
+    live-preview-nvim
     nvim-treesitter-textobjects
     (nvim-treesitter.withPlugins (
       plugins: with plugins; [
@@ -40,6 +42,8 @@ let
         markdown
         yaml
         toml
+        html
+        css
       ]
     ))
   ];
